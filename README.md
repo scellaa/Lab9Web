@@ -19,16 +19,6 @@ Gunakan database `latihan1` yang sudah dipakai project sebelumnya. Tabel `data_b
 - `stok`
 - `gambar`
 
-File SQL tidak disertakan karena dump database tidak diberikan. Pastikan struktur tabel sesuai dengan kolom di atas.
-
-## Cara menjalankan
-1. Salin folder `Lab9Web` ke direktori web server, misalnya `htdocs`.
-2. Jalankan Apache dan MySQL.
-3. Pastikan database `latihan1` dan tabel `data_barang` tersedia.
-4. Periksa konfigurasi koneksi di `config/database.php`.
-5. Pastikan folder `gambar` dapat ditulisi oleh web server.
-6. Buka `http://localhost/Lab9Web/`.
-
 ## Daftar route
 - `index.php` — Dashboard
 - `index.php?page=barang/list` — Daftar barang
@@ -44,8 +34,35 @@ File SQL tidak disertakan karena dump database tidak diberikan. Pastikan struktu
 - `assets/css/` — stylesheet
 - `gambar/` — tempat penyimpanan gambar upload
 
-## Catatan
-Router menggunakan whitelist sehingga nilai parameter `page` tidak langsung dijadikan path file. Operasi tambah, ubah, dan hapus menggunakan POST serta prepared statement untuk query yang menerima input.
+## Update setiap program
+1. Tampilan
+Before <br>
+Pada bagian ini, hanya database yang dihasilkan tanpa gaya tampilan
+<img width="943" height="471" alt="image" src="https://github.com/user-attachments/assets/0d878a88-60ff-4aad-9509-c761c1ef5e10" />
 
-# Lab9Web
+After <br> 
+Setelahnya, terdapat gaya tampilan dan struktur data yang lebih baik <br>
+<img width="947" height="583" alt="image" src="https://github.com/user-attachments/assets/bbea0ae9-c769-4a52-88ad-4836c6c2215c" />
+<img width="943" height="681" alt="image" src="https://github.com/user-attachments/assets/50378b09-56a2-48b8-aa32-68003bd1b944" />
+
+2. Aksi CRUD
+Before <br> 
+4. <img width="600" height="230" alt="image" src="https://github.com/user-attachments/assets/0087029b-fee2-496c-bd69-55bdd1e8a8cc" />
+
+After <br> 
+<img width="950" height="859" alt="image" src="https://github.com/user-attachments/assets/da32fa03-2028-4b6f-8c44-c0f53d4284ab" />
+
+Before <br>
+Terdapat 3 stock HP 
+<img width="914" height="688" alt="image" src="https://github.com/user-attachments/assets/8ac0e293-540c-47ea-b178-45701b15fdf3" />
+
+
+After <br>
+Menampilkan notifikasi konfirmasi 
+<img width="944" height="608" alt="image" src="https://github.com/user-attachments/assets/0c5ff6fd-e51d-4299-9d15-02eadd5714b9" />
+<img width="929" height="630" alt="image" src="https://github.com/user-attachments/assets/4d9bf952-df87-40d1-8e54-330fdc2e19d1" />
+
+
+
+
 
