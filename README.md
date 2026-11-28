@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Lab9Web — PHP Modular
 
 Project ini merupakan pengembangan aplikasi CRUD Data Barang dari praktikum sebelumnya dengan menerapkan modularisasi PHP.
@@ -45,3 +46,6 @@ File SQL tidak disertakan karena dump database tidak diberikan. Pastikan struktu
 
 ## Catatan
 Router menggunakan whitelist sehingga nilai parameter `page` tidak langsung dijadikan path file. Operasi tambah, ubah, dan hapus menggunakan POST serta prepared statement untuk query yang menerima input.
+=======
+# Lab9Web
+>>>>>>> c603cdcf8a03e41d11152bd64e617fd137bf31bb
