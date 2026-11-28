@@ -1,6 +1,9 @@
 
 # Lab9Web — PHP Modular
 
+NAMA: MAYSCELA HERLIYAWATI
+NIM:312510371
+
 Project ini merupakan pengembangan aplikasi CRUD Data Barang dari praktikum sebelumnya dengan menerapkan modularisasi PHP.
 
 ## Teknologi
@@ -35,7 +38,7 @@ Gunakan database `latihan1` yang sudah dipakai project sebelumnya. Tabel `data_b
 - `gambar/` — tempat penyimpanan gambar upload
 
 ## Update setiap program
-1. Tampilan
+1. Tampilan <br>
 Before <br>
 Pada bagian ini, hanya database yang dihasilkan tanpa gaya tampilan
 <img width="943" height="471" alt="image" src="https://github.com/user-attachments/assets/0d878a88-60ff-4aad-9509-c761c1ef5e10" />
@@ -45,7 +48,7 @@ Setelahnya, terdapat gaya tampilan dan struktur data yang lebih baik <br>
 <img width="947" height="583" alt="image" src="https://github.com/user-attachments/assets/bbea0ae9-c769-4a52-88ad-4836c6c2215c" />
 <img width="943" height="681" alt="image" src="https://github.com/user-attachments/assets/50378b09-56a2-48b8-aa32-68003bd1b944" />
 
-2. Aksi CRUD
+2. Aksi CRUD <br>
 Before <br> 
 4. <img width="600" height="230" alt="image" src="https://github.com/user-attachments/assets/0087029b-fee2-496c-bd69-55bdd1e8a8cc" />
 
@@ -63,6 +66,18 @@ Menampilkan notifikasi konfirmasi
 <img width="929" height="630" alt="image" src="https://github.com/user-attachments/assets/4d9bf952-df87-40d1-8e54-330fdc2e19d1" />
 
 
+Before <br>
+<img width="929" height="630" alt="image" src="https://github.com/user-attachments/assets/4d9bf952-df87-40d1-8e54-330fdc2e19d1" />
+
+After <br>
+<img width="928" height="624" alt="image" src="https://github.com/user-attachments/assets/7cf52e12-b309-4c66-b72c-cebc53dc31b2" />
+
+Before <br>
+sebelumnya tidak ada stok untuk laptop lenovo LOQ 
+<img width="929" height="630" alt="image" src="https://github.com/user-attachments/assets/4d9bf952-df87-40d1-8e54-330fdc2e19d1" />
+
+After <br> 
+<img width="921" height="731" alt="image" src="https://github.com/user-attachments/assets/d7d94853-9430-4a58-bbec-44aca3243ebe" />
 
 
 
